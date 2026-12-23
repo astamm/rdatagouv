@@ -4,7 +4,8 @@
 
 This is the first release of **rdatagouv**, an R client for the public API of
 data.gouv.fr, the French government's open data platform. Download and install
-the package to explore, download and reuse public datasets from your terminal.
+the package to explore, download and reuse public datasets from your R console
+or an IDE such as RStudio or Positron.
 
 The package is organised around the workflow it supports:
 
